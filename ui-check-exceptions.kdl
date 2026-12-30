@@ -1,0 +1,3 @@
+exceptions {
+    waive "container-alignment" reason="Persistent 256px left documentation sidebar intentionally offsets the main reading column from viewport center on desktop/landscape tablet widths (matching the original Starlight layout)."
+}

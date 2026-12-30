@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="svs-title svs-desc">
+  <title id="svs-title">One goal requires several Git commands</title>
+  <desc id="svs-desc">Comparison diagram showing a single user goal (Save my work and send it) expanding into three sequential Git commands: add, commit, and push.</desc>
+  <defs>
+    <marker id="svs-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--themed-svg-diagram-color-edge, #52627a)" />
+    </marker>
+    <marker id="svs-arrow-accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="150" rx="10" fill="var(--themed-svg-diagram-color-canvas, #ffffff)" />
+
+  <!-- Goal box -->
+  <rect x="20" y="22" width="248" height="106" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-border-primary, #d2dae4)" stroke-width="1.25" />
+  <text x="144" y="44" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-text-muted, #4f5e73)">WHAT YOU WANT</text>
+  <rect x="38" y="60" width="212" height="48" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="144" y="89" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">Save my work and send it</text>
+
+  <!-- Steps box -->
+  <rect x="316" y="22" width="424" height="106" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="528" y="44" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-accent-primary, #1d2baf)">WHAT YOU ACTUALLY DO</text>
+
+  <rect x="336" y="60" width="96" height="48" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.25" />
+  <text x="384" y="89" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">add</text>
+
+  <rect x="476" y="60" width="106" height="48" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.25" />
+  <text x="529" y="89" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">commit</text>
+
+  <rect x="624" y="60" width="96" height="48" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.25" />
+  <text x="672" y="89" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">push</text>
+
+  <!-- Arrows -->
+  <line x1="250" y1="84" x2="332" y2="84" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.75" marker-end="url(#svs-arrow)" />
+  <line x1="432" y1="84" x2="472" y2="84" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.75" marker-end="url(#svs-arrow-accent)" />
+  <line x1="582" y1="84" x2="620" y2="84" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.75" marker-end="url(#svs-arrow-accent)" />
+</svg>

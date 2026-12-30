@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 316" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">How Git commands fit together</title>
+  <desc id="wf-desc">Workflow diagram showing Start (clone) feeding into Daily loop (status, add, commit, push, pull), Branches (branch, checkout or switch, merge back to commit), and Inspect (log, diff).</desc>
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--themed-svg-diagram-color-edge, #52627a)" />
+    </marker>
+    <marker id="wf-arrow-accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="316" rx="10" fill="var(--themed-svg-diagram-color-canvas, #ffffff)" />
+
+  <!-- Start group -->
+  <rect x="20" y="28" width="128" height="92" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-border-primary, #d2dae4)" stroke-width="1.25" />
+  <text x="84" y="48" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-text-muted, #4f5e73)">START</text>
+  <rect x="40" y="62" width="88" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="84" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">clone</text>
+
+  <!-- Daily loop group -->
+  <rect x="180" y="28" width="680" height="92" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="520" y="48" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-accent-primary, #1d2baf)">DAILY LOOP</text>
+
+  <rect x="200" y="62" width="102" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.25" />
+  <text x="251" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">status</text>
+
+  <rect x="336" y="62" width="94" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="383" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">add</text>
+
+  <rect x="464" y="62" width="110" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="519" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">commit</text>
+
+  <rect x="608" y="62" width="96" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="656" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">push</text>
+
+  <rect x="744" y="62" width="96" height="40" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="792" y="87" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">pull</text>
+
+  <!-- Branches group -->
+  <rect x="180" y="156" width="460" height="112" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-border-primary, #d2dae4)" stroke-width="1.25" />
+  <text x="410" y="177" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-text-muted, #4f5e73)">BRANCHES</text>
+
+  <rect x="200" y="196" width="102" height="44" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="251" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">branch</text>
+
+  <rect x="336" y="196" width="152" height="44" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="412" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">checkout / switch</text>
+
+  <rect x="522" y="196" width="98" height="44" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="571" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">merge</text>
+
+  <!-- Inspect group -->
+  <rect x="668" y="156" width="192" height="112" rx="10" fill="var(--themed-svg-diagram-color-surface-secondary, #eef2f6)" stroke="var(--themed-svg-diagram-color-border-primary, #d2dae4)" stroke-width="1.25" />
+  <text x="764" y="177" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="var(--themed-svg-diagram-color-text-muted, #4f5e73)">INSPECT</text>
+
+  <rect x="688" y="196" width="68" height="44" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="722" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">log</text>
+
+  <rect x="774" y="196" width="68" height="44" rx="7" fill="var(--themed-svg-diagram-color-surface-primary, #f8fafc)" stroke="var(--themed-svg-diagram-color-border-primary, #cbd5e1)" stroke-width="1.25" />
+  <text x="808" y="223" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="var(--themed-svg-diagram-color-text-primary, #161d29)">diff</text>
+
+  <!-- Edges: Daily loop -->
+  <line x1="128" y1="82" x2="196" y2="82" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.75" marker-end="url(#wf-arrow)" />
+  <line x1="302" y1="82" x2="332" y2="82" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.75" marker-end="url(#wf-arrow-accent)" />
+  <line x1="430" y1="82" x2="460" y2="82" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.75" marker-end="url(#wf-arrow-accent)" />
+  <line x1="574" y1="82" x2="604" y2="82" stroke="var(--themed-svg-diagram-color-accent-primary, #1d2baf)" stroke-width="1.75" marker-end="url(#wf-arrow-accent)" />
+  <line x1="708" y1="82" x2="740" y2="82" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.75" marker-start="url(#wf-arrow)" marker-end="url(#wf-arrow)" />
+
+  <!-- Edges: Branches -->
+  <line x1="251" y1="102" x2="251" y2="192" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.6" marker-end="url(#wf-arrow)" />
+  <line x1="302" y1="218" x2="332" y2="218" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.6" marker-end="url(#wf-arrow)" />
+  <line x1="488" y1="218" x2="518" y2="218" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.6" marker-end="url(#wf-arrow)" />
+  <path d="M 571 196 L 571 142 L 519 142 L 519 106" fill="none" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.6" marker-end="url(#wf-arrow)" />
+
+  <!-- Edges: Inspect (routed cleanly beneath Branches with zero crossings) -->
+  <path d="M 226 102 L 226 138 L 164 138 L 164 292 L 722 292 L 722 244" fill="none" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#wf-arrow)" />
+  <path d="M 722 292 L 808 292 L 808 244" fill="none" stroke="var(--themed-svg-diagram-color-edge, #52627a)" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#wf-arrow)" />
+</svg>

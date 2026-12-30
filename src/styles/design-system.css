@@ -1,0 +1,172 @@
+/*
+ * Git-GUD Design System Tokens — v2.0.0
+ * Complexity tier: minimal (cool slate neutrals + 1 interactive accent + iconic g1t brand mark)
+ *
+ * Framework-agnostic CSS custom properties matching @hci-nerdz/cult-ui-solid HSL vars.
+ * Paired docs: DESIGN.md, .devcentr/fonts.kdl
+ */
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 222 26% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 26% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 26% 12%;
+    --primary: 222 26% 14%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 210 18% 94%;
+    --secondary-foreground: 222 26% 14%;
+    --muted: 210 18% 94%;
+    --muted-foreground: 215 16% 36%;
+    --accent: 214 28% 92%;
+    --accent-foreground: 222 26% 12%;
+    --destructive: 0 72% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 18% 85%;
+    --input: 214 18% 76%;
+    --ring: 228 70% 42%;
+
+    /* Primary interactive accent (disciplined cobalt matching original light g1t mark) */
+    --accent-signal: 228 70% 42%;
+    --accent-signal-hover: 228 72% 35%;
+    --accent-on-signal: 0 0% 100%;
+    --accent-soft: 228 65% 94%;
+
+    /* Preserved signature g1t-GUD terminal brand mark */
+    --brand-terminal: #1d2baf;
+    --brand-terminal-glow: rgba(29, 43, 175, 0.22);
+
+    /* Semantic aliases */
+    --surface-primary: hsl(var(--background));
+    --surface-muted: hsl(var(--muted));
+    --surface-elevated: hsl(var(--card));
+    --border-subtle: hsl(var(--border));
+    --text-primary: hsl(var(--foreground));
+    --text-muted: hsl(var(--muted-foreground));
+
+    /* Strict 2-step radius scale */
+    --radius-control: 0.5rem;
+    --radius-panel: 0.75rem;
+
+    /* Typography */
+    --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Spacing scale */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+
+    /* Themed SVG bindings (Light) */
+    --themed-svg-diagram-color-canvas: hsl(var(--card));
+    --themed-svg-diagram-color-surface-primary: hsl(var(--background));
+    --themed-svg-diagram-color-surface-secondary: hsl(var(--muted));
+    --themed-svg-diagram-color-text-primary: hsl(var(--foreground));
+    --themed-svg-diagram-color-text-muted: hsl(var(--muted-foreground));
+    --themed-svg-diagram-color-border-primary: hsl(var(--border));
+    --themed-svg-diagram-color-edge: #52627a;
+    --themed-svg-diagram-color-edge-label: #3d4b60;
+    --themed-svg-diagram-color-accent-primary: #1d2baf;
+    --themed-svg-diagram-color-accent-on-primary: #ffffff;
+
+    color-scheme: light;
+  }
+
+  .dark,
+  [data-theme="dark"] {
+    --background: 222 22% 9%;
+    --foreground: 210 20% 93%;
+    --card: 222 19% 12.5%;
+    --card-foreground: 210 20% 93%;
+    --popover: 222 19% 12.5%;
+    --popover-foreground: 210 20% 93%;
+    --primary: 210 20% 93%;
+    --primary-foreground: 222 22% 9%;
+    --secondary: 222 18% 16%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 222 18% 15.5%;
+    --muted-foreground: 215 14% 68%;
+    --accent: 222 20% 18%;
+    --accent-foreground: 210 20% 93%;
+    --destructive: 0 72% 62%;
+    --destructive-foreground: 222 22% 9%;
+    --border: 220 15% 23%;
+    --input: 220 15% 32%;
+    --ring: 224 82% 72%;
+
+    /* Interactive accent (accessible periwinkle-blue on dark slate) */
+    --accent-signal: 224 82% 72%;
+    --accent-signal-hover: 224 86% 79%;
+    --accent-on-signal: 222 26% 10%;
+    --accent-soft: 224 38% 18%;
+
+    /* Preserved signature g1t-GUD dark terminal green */
+    --brand-terminal: #00ff41;
+    --brand-terminal-glow: rgba(0, 255, 65, 0.35);
+
+    /* Themed SVG bindings (Dark) */
+    --themed-svg-diagram-color-canvas: hsl(var(--card));
+    --themed-svg-diagram-color-surface-primary: hsl(var(--background));
+    --themed-svg-diagram-color-surface-secondary: hsl(var(--muted));
+    --themed-svg-diagram-color-text-primary: hsl(var(--foreground));
+    --themed-svg-diagram-color-text-muted: hsl(var(--muted-foreground));
+    --themed-svg-diagram-color-border-primary: #3b4659;
+    --themed-svg-diagram-color-edge: #93a3ba;
+    --themed-svg-diagram-color-edge-label: #b4c1d4;
+    --themed-svg-diagram-color-accent-primary: #7fa2f3;
+    --themed-svg-diagram-color-accent-on-primary: #101520;
+
+    color-scheme: dark;
+  }
+
+  html {
+    background-color: var(--surface-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--surface-primary);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

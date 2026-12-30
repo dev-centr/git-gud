@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph start[" Start "]
+    A[clone]
+  end
+  subgraph daily[" Daily loop "]
+    B[status]
+    C[add]
+    D[commit]
+    E[push]
+    F[pull]
+  end
+  subgraph branches[" Branches "]
+    G[branch]
+    H[checkout / switch]
+    I[merge]
+  end
+  subgraph inspect[" Inspect "]
+    J[log]
+    K[diff]
+  end
+
+  A --> B
+  B --> C --> D --> E
+  E <--> F
+  B --> G --> H --> I --> D
+  B --> J
+  B --> K

@@ -38,4 +38,4 @@ You get a **complete** reference: tutorials, task-based guides, and a full comma
 
 We don’t copy his diagrams or his text here; his article is on his blog. We do reuse his **core arguments** in our own words in [Why Git feels hard](/why-git-feels-hard/), and we’re grateful for his work. Thank you, Steve.
 
-**This site is built with [Starlight](https://starlight.astro.build/)** — the documentation theme for [Astro](https://astro.build). Starlight gives us the sidebar, search, and clean layout you see here. Thank you to the Astro team and Starlight contributors.
+**This site is part of [DevCentr](https://devcentr.org)** and is built with **[SolidJS 2.0](https://www.solidjs.com/)** and **[@hci-nerdz/cult-ui-solid](https://github.com/HCI-Nerdz/cult-ui-solid)**, hosted statically on GitHub Pages. Its original v1 layout was built with [Starlight](https://starlight.astro.build/) for [Astro](https://astro.build) (preserved at git tag `legacy-starlight-v1`).

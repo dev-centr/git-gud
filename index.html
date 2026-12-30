@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Git-GUD — Git Guided Usage Document</title>
+    <meta
+      name="description"
+      content="Git Guided Usage Document. A complete Git reference in simple words. Tutorials, how-to guides, and reference. Written so anyone can follow."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script data-cfasync="false">
+      (function () {
+        var key = "git-gud-theme";
+        var saved = null;
+        try { saved = localStorage.getItem(key); } catch (e) {}
+        var mq = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
+        var mode = saved === "dark" || saved === "light" ? saved : (mq && mq.matches ? "dark" : "light");
+        if (mode === "dark") document.documentElement.classList.add("dark");
+        document.documentElement.dataset.theme = mode;
+        document.documentElement.style.colorScheme = mode;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" data-cfasync="false" src="/src/main.tsx"></script>
+  </body>
+</html>

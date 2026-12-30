@@ -1,0 +1,10 @@
+flowchart LR
+  subgraph simple[" What you want "]
+    A[Save my work and send it]
+  end
+  subgraph steps[" What you actually do "]
+    B[add]
+    C[commit]
+    D[push]
+  end
+  A --> B --> C --> D

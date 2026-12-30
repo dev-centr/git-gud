@@ -1,0 +1,13 @@
+= Changelog
+
+See also the link:https://docs.devcentr.org/home/changelog/[DevCentr Docs Changelog] for cross-org updates.
+
+== 2.0.0 — 2026-12-30
+
+* Transferred repository from `AMDphreak/git-gud.info` to `dev-centr/git-gud` and migrated live site to `https://git-gud.devcentr.org` (GitHub Pages static host).
+* Tagged the untouched Astro + Starlight v1 site as `legacy-starlight-v1`.
+* Rebuilt site on SolidJS 2.0, `@hci-nerdz/cult-ui-solid` (disciplined neutral preset), Tailwind CSS v4, and Vite 8 with full build-time static HTML prerendering, `sitemap.xml`, `robots.txt`, and Schema.org JSON-LD.
+* Upgraded typography to self-hosted `Inter Variable` and `JetBrains Mono Variable` via Fontsource (locked in `.devcentr/fonts.kdl`).
+* Replaced runtime Mermaid rendering with web-compatible inline Themed SVG diagrams (`src/assets/diagrams/`).
+* Added mandatory WebMCP tools (`get_site_entrypoints`, `search_git_docs`, `navigate_doc`, `toggle_theme`).
+* Preserved the iconic `g1t-GUD` mark (light cobalt / dark terminal green), `git-logo-h4xor` branch favicon, and Steve Bennett acknowledgment.

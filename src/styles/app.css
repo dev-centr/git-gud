@@ -1,0 +1,261 @@
+@import "tailwindcss";
+@source "../../node_modules/@hci-nerdz/cult-ui-solid/src";
+@import "./design-system.css";
+@import "@hci-nerdz/cult-ui-solid/styles.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* Disciplined neutral overrides for cult-ui surfaces so docs stay calm and sharp */
+  .gg-brand-terminal {
+    color: var(--brand-terminal);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-shadow: 0 0 8px var(--brand-terminal-glow);
+  }
+
+  .gg-codeblock {
+    border-radius: var(--radius-panel) !important;
+    border-color: hsl(var(--border)) !important;
+    background-color: hsl(var(--muted) / 0.55) !important;
+    box-shadow: none !important;
+    padding: 0.25rem !important;
+    margin-block: 1.25rem;
+  }
+
+  .gg-codeblock pre {
+    border-radius: calc(var(--radius-panel) - 3px) !important;
+    border-color: hsl(var(--border) / 0.75) !important;
+    background-color: hsl(var(--card)) !important;
+    font-size: 0.875rem !important;
+    line-height: 1.65 !important;
+    padding: 0.9rem 1rem !important;
+    margin: 0 !important;
+  }
+
+  .gg-btn-accent {
+    border-radius: var(--radius-control) !important;
+    box-shadow: none !important;
+    background: hsl(var(--accent-signal)) !important;
+    border: 1px solid hsl(var(--accent-signal)) !important;
+    padding: 0 !important;
+  }
+  .gg-btn-accent > span {
+    border-radius: calc(var(--radius-control) - 1px) !important;
+    background: hsl(var(--accent-signal)) !important;
+    color: hsl(var(--accent-on-signal)) !important;
+    box-shadow: none !important;
+  }
+  .gg-btn-accent:hover > span {
+    background: hsl(var(--accent-signal-hover)) !important;
+  }
+
+  .gg-btn-quiet {
+    border-radius: var(--radius-control) !important;
+    box-shadow: none !important;
+    background: hsl(var(--card)) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    padding: 0 !important;
+  }
+  .gg-btn-quiet > span {
+    border-radius: calc(var(--radius-control) - 1px) !important;
+    background: hsl(var(--card)) !important;
+    color: hsl(var(--foreground)) !important;
+    box-shadow: none !important;
+  }
+  .gg-btn-quiet:hover > span {
+    background: hsl(var(--muted)) !important;
+  }
+
+  .gg-card-neutral {
+    border-radius: var(--radius-panel) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    background-color: hsl(var(--card)) !important;
+    box-shadow: none !important;
+  }
+
+  .gg-expandable-card {
+    border-radius: var(--radius-panel) !important;
+    border: 1px solid hsl(var(--border)) !important;
+    background-color: hsl(var(--muted) / 0.5) !important;
+    box-shadow: none !important;
+  }
+  .gg-expandable-card:hover {
+    box-shadow: none !important;
+    border-color: hsl(var(--input)) !important;
+  }
+
+  /* Sidebar cheat sheet button (preserves signature v1 accent treatment) */
+  .gg-sidebar-cheatsheet {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.35rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: var(--radius-control);
+    border: 1px solid hsl(var(--accent-signal));
+    background: hsl(var(--accent-soft));
+    color: hsl(var(--accent-signal));
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+  .gg-sidebar-cheatsheet:hover,
+  .gg-sidebar-cheatsheet:focus-visible,
+  .gg-sidebar-cheatsheet[aria-current="page"] {
+    background: hsl(var(--accent-signal));
+    color: hsl(var(--accent-on-signal));
+    border-color: hsl(var(--accent-signal));
+  }
+
+  /* Reading prose typography */
+  .doc-prose {
+    font-size: 1rem;
+    line-height: 1.72;
+    color: hsl(var(--foreground));
+  }
+  .doc-prose > *:first-child {
+    margin-top: 0;
+  }
+  .doc-prose p {
+    margin-block: 1rem;
+  }
+  .doc-prose h2 {
+    font-size: 1.45rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+    margin-top: 2.25rem;
+    margin-bottom: 0.75rem;
+    color: hsl(var(--foreground));
+  }
+  .doc-prose h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.35;
+    margin-top: 1.75rem;
+    margin-bottom: 0.5rem;
+    color: hsl(var(--foreground));
+  }
+  .doc-prose ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+    margin-block: 0.9rem;
+  }
+  .doc-prose ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+    margin-block: 0.9rem;
+  }
+  .doc-prose li {
+    margin-block: 0.35rem;
+  }
+  .doc-prose hr {
+    border: 0;
+    border-top: 1px solid hsl(var(--border));
+    margin-block: 1.75rem;
+  }
+  .doc-prose a {
+    color: hsl(var(--accent-signal));
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    font-weight: 500;
+    transition: opacity 120ms ease;
+  }
+  .doc-prose a:hover {
+    opacity: 0.82;
+  }
+  .doc-prose strong {
+    font-weight: 650;
+    color: hsl(var(--foreground));
+  }
+  .doc-prose :not(pre) > code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    padding: 0.14em 0.38em;
+    border-radius: 5px;
+    background-color: hsl(var(--muted));
+    border: 1px solid hsl(var(--border) / 0.8);
+    color: hsl(var(--foreground));
+    word-break: break-word;
+  }
+  .doc-prose blockquote {
+    border-left: 3px solid hsl(var(--accent-signal));
+    margin-block: 1.25rem;
+    padding: 0.25rem 0 0.25rem 1rem;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* Responsive table wrapper */
+  .gg-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-block: 1.25rem;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-panel);
+    background-color: hsl(var(--card));
+  }
+  .gg-table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+  }
+  .gg-table-wrap thead th {
+    text-align: left;
+    font-weight: 600;
+    padding: 0.7rem 0.95rem;
+    background-color: hsl(var(--muted) / 0.7);
+    border-bottom: 1px solid hsl(var(--border));
+    color: hsl(var(--foreground));
+  }
+  .gg-table-wrap tbody td {
+    padding: 0.7rem 0.95rem;
+    border-bottom: 1px solid hsl(var(--border) / 0.7);
+    vertical-align: top;
+  }
+  .gg-table-wrap tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .gg-table-wrap tbody td:first-child code {
+    white-space: nowrap;
+  }
+
+  /* Inline SVG diagram figure */
+  .gg-diagram-svg svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+  }
+
+  /* Footer nav links (ux-defaults: no resting underline, prominent size) */
+  .gg-footer-link {
+    display: inline-block;
+    padding-block: 0.2rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: hsl(var(--foreground));
+    text-decoration: none;
+    transition: color 140ms ease;
+  }
+  .gg-footer-link:hover,
+  .gg-footer-link:focus-visible {
+    color: hsl(var(--accent-signal));
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}

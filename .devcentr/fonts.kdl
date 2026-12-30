@@ -1,0 +1,5 @@
+fonts {
+  preference oss
+  role ui_sans face "inter" tier oss install web
+  role code face "jetbrains-mono" tier oss install web
+}

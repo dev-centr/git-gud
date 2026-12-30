@@ -5,8 +5,6 @@ template: splash
 tableOfContents: false
 ---
 
-<div class="cheat-sheet">
-
 **Use this page when you know what you want to do and need the exact command.** Short and clear. No lessons.
 
 ---
@@ -64,12 +62,3 @@ tableOfContents: false
 | `git restore --staged file` | Un-stages the file. The file still has your changes. |
 | `git stash` | Puts your changes aside for a bit. Your folder looks like the last commit. |
 | `git stash pop` | Brings the stashed changes back. |
-
-</div>
-
-<style>
-.cheat-sheet { max-width: 56rem; margin: 0 auto; }
-.cheat-sheet table { width: 100%; }
-.cheat-sheet th { text-align: left; }
-.cheat-sheet code { font-size: 0.9em; }
-</style>
